@@ -1,0 +1,176 @@
+ :root {
+            --darkest-blue: #011C40;
+            --dark-blue: #023859;
+            --middle-blue: #26658C;
+            --light-blue: #54ACBF;
+            --lightest-blue: #A7EBF2;
+            --text-color: #E0F2F7;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: stretch;
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--darkest-blue), var(--lightest-blue));
+            color: var(--text-color);
+        }
+
+        /* --- NAVIGATION BAR STYLES --- */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: var(--dark-blue);
+            padding: 15px 40px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        /* Styling for all anchor links in nav-links */
+        .nav-links a {
+            color: var(--lightest-blue);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1em;
+            transition: color 0.3s ease, border-bottom 0.3s ease;
+            padding-bottom: 3px;
+        }
+
+        .nav-links a:hover {
+            color: var(--text-color);
+            border-bottom: 2px solid var(--lightest-blue);
+        }
+
+        /* --- HOME ICON STYLES --- */
+        .home-icon-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 30px;
+            height: 30px;
+            /* Remove the hover border for the icon link to keep it clean */
+            border-bottom: none !important;
+        }
+
+        .home-icon {
+            width: 100%;
+            height: 100%;
+            fill: var(--lightest-blue);
+            transition: fill 0.3s ease;
+        }
+
+        .home-icon-link:hover .home-icon {
+            fill: var(--text-color);
+        }
+        /* --- END HOME ICON STYLES --- */
+
+
+        .logout-button {
+            background-color: transparent;
+            color: var(--lightest-blue);
+            border: 2px solid var(--lightest-blue);
+            padding: 8px 18px;
+            border-radius: 5px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .logout-button:hover {
+            background-color: var(--lightest-blue);
+            color: var(--darkest-blue);
+            box-shadow: 0 0 10px var(--lightest-blue);
+        }
+
+        /* --- DASHBOARD CONTENT STYLES --- */
+        .content-wrapper {
+            flex-grow: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .dashboard-container {
+            background-color: rgba(1, 28, 64, 0.8);
+            padding: 50px 60px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            width: 80%;
+            max-width: 600px;
+            text-align: center;
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+            border: 1px solid rgba(167, 235, 242, 0.3);
+        }
+
+        .welcome-header {
+            color: var(--lightest-blue);
+            margin-bottom: 30px;
+            font-size: 2.5em;
+            font-weight: 700;
+        }
+
+        .welcome-header span {
+            color: var(--light-blue);
+        }
+
+        .action-buttons {
+            /* Keep flex-direction: column for consistent spacing even with one button */
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .action-buttons button {
+            width: 100%;
+            padding: 18px;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.2em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        /* The single remaining button will use the primary style */
+        .borrow-button {
+            /* Adjusted to use the primary style for a standalone button */
+            background: linear-gradient(90deg, var(--middle-blue), var(--light-blue));
+            color: var(--text-color);
+        }
+
+        .borrow-button:hover {
+            background: linear-gradient(90deg, var(--darkest-blue), var(--middle-blue));
+            box-shadow: 0 8px 25px rgba(38, 101, 140, 0.5);
+            transform: translateY(-3px);
+        }
+        
+        /* The .list-button and its hover style are no longer needed, so they're removed from the HTML.
+           I've kept the CSS for .list-button in this block commented out just to show what was removed,
+           but ideally, it should be deleted from a final stylesheet.
+        
+        .list-button {
+            background: var(--light-blue);
+            color: var(--darkest-blue);
+        }
+
+        .list-button:hover {
+            background: var(--lightest-blue);
+            box-shadow: 0 8px 25px rgba(167, 235, 242, 0.5);
+            transform: translateY(-3px);
+        }
+        */
+
+        
